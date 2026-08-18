@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">PostAngle</title>
+  <desc id="desc">Find the angle. Make the point. Publish with proof.</desc>
+  <rect width="1280" height="640" fill="#fffaf8"/>
+  <rect width="420" height="640" fill="#1e3a5f"/>
+  <rect width="20" height="640" fill="#C41230"/>
+  <path d="M92 174 L274 320 L92 466" fill="none" stroke="#ffffff" stroke-width="48" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="334" cy="320" r="38" fill="#C41230"/>
+  <text x="500" y="228" fill="#1e3a5f" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="96" font-weight="800">PostAngle</text>
+  <text x="504" y="307" fill="#C41230" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="31" font-weight="700">FIND THE ANGLE. MAKE THE POINT.</text>
+  <text x="504" y="374" fill="#374151" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="27">Write with judgment. Adapt by audience.</text>
+  <text x="504" y="416" fill="#374151" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="27">Publish with proof.</text>
+  <line x1="504" y1="470" x2="1130" y2="470" stroke="#d8c9ca" stroke-width="2"/>
+  <text x="504" y="522" fill="#6b7280" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22">lcax.asia · 300+ client engagements</text>
+</svg>

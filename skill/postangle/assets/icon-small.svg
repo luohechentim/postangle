@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">PostAngle icon</title>
+  <desc id="desc">A white angle and red point on a navy field</desc>
+  <rect width="400" height="400" rx="64" fill="#1e3a5f"/>
+  <path d="M104 92 L248 200 L104 308" fill="none" stroke="#ffffff" stroke-width="42" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="292" cy="200" r="34" fill="#C41230"/>
+</svg>

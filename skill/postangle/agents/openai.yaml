@@ -1,0 +1,7 @@
+interface:
+  display_name: "PostAngle"
+  short_description: "Turn raw ideas into sharp, audience-native posts"
+  icon_small: "./assets/icon-small.svg"
+  icon_large: "./assets/icon-large.svg"
+  brand_color: "#C41230"
+  default_prompt: "Use $postangle to find the strongest content angle, write an evidence-led version for the intended audience, and prepare it for safe publishing."
