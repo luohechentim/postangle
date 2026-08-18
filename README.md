@@ -8,6 +8,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/luohechentim/postangle/releases/latest"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/luohechentim/postangle?color=C41230"></a>
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-1e3a5f"></a>
+  <a href="https://github.com/luohechentim/postangle/discussions"><img alt="GitHub Discussions" src="https://img.shields.io/badge/discussions-open-C41230"></a>
+</p>
+
+<p align="center">
   <a href="#install">Install</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#examples">Example</a> ·
@@ -196,3 +202,5 @@ $postangle 先找角度，再把这份素材写成有观点、有证据、适合
 ---
 
 Built from practice, not prompt folklore — [lcax.asia](https://lcax.asia)
+
+If you believe content should start with a point of view—not a translation prompt—**star the repository** and share a before/after example in [Discussions](https://github.com/luohechentim/postangle/discussions).
